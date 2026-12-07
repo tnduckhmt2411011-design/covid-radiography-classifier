@@ -1,5 +1,9 @@
 # COVID-19 Radiography Classifier
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24918523.svg)](https://doi.org/10.5281/zenodo.24918523)
+
+> **Preprint:** Tran, N. D. (2026). *Classical Machine Learning for Four-Class Chest X-Ray Classification and Quantitative Assessment of Outside-Mask Reliance on the COVID-19 Radiography Database*. Zenodo. https://doi.org/10.5281/zenodo.24918523
+
 Dự án bài tập lớn môn Học máy (Machine Learning) thực hiện phân loại 4 nhóm ảnh X-quang ngực:
 - **Normal** (Bình thường)
 - **COVID-19**
